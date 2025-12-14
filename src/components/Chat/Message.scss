@@ -1,0 +1,37 @@
+.message-row {
+  display: flex;
+  margin-bottom: 12px;
+  width: 100%;
+
+  &.user {
+    justify-content: flex-end;
+  }
+
+  &.bot {
+    justify-content: flex-start;
+  }
+}
+
+.message {
+  max-width: 70%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  word-wrap: break-word;
+  font-size: 14px;
+
+  &.user {
+    background-color: #2563eb;
+    border-radius: 12px 12px 0 12px;
+  }
+
+  &.bot {
+    background-color: #1e293b;
+    border-radius: 12px 12px 12px 0;
+  }
+}
+
+.message-time {
+  font-size: 11px;
+  opacity: 0.6;
+  margin-top: 4px;
+}
